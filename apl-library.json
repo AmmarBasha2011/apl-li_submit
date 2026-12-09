@@ -1,20 +1,20 @@
 {
-  "name": "li_submit",
-  "package": "li-submit",
-  "version": "1.0.0",
-  "title": "مكتبة li_submit — مكتبة li_submit للغة APL للغة APL",
-  "description": "مكتبة li_submit للغة APL. كلمات عربية للغة APL تلف حزمة li_submit.",
-  "entry": "li_submit_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "li-submit"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "li_submit"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-li_submit"
+ "name": "li_submit",
+ "package": "li-submit",
+ "version": "1.0.0",
+ "title": "مكتبة li_submit للغة APL",
+ "description": "مكتبة li_submit للغة APL. كلمات عربية للغة APL تلف حزمة li_submit.",
+ "entry": "li_submit_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "li-submit"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "li_submit"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-li_submit"
 }
